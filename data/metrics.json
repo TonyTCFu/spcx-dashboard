@@ -1,17 +1,17 @@
 {
-  "data_source": "Yahoo Finance / NASDAQ Live Feed (2026-12-03 盘中实时价: $138.74)",
+  "data_source": "Yahoo Finance / NASDAQ Live Feed (2026-12-04 盘中实时价: $132.01)",
   "computation_method": "API Ingestion + Quantitative Formula (DTC = Shares Short / Volume, SI = Shares Short / Float)",
-  "cache_version": "v_yf_2026-12-03_1796385989",
-  "last_updated": "2026-12-04 12:06:29",
-  "benchmark_date": "2026-12-03",
-  "benchmark_date_display": "2026年12月3日（周四）",
+  "cache_version": "v_yf_2026-12-04_1796419100",
+  "last_updated": "2026-12-04 21:18:20",
+  "benchmark_date": "2026-12-04",
+  "benchmark_date_display": "2026年12月4日（周五）",
   "is_live_tick": true,
-  "previous_close": 139.87,
+  "previous_close": 138.74,
   "ticker": "SPCX",
   "company_name": "Space Exploration Technologies Corp.",
   "raw_market_stats": {
-    "latest_close_price": 138.74,
-    "latest_daily_volume": 68495000,
+    "latest_close_price": 132.01,
+    "latest_daily_volume": 70019296,
     "estimated_shares_short": 137068748,
     "estimated_free_float": 4344989712
   },
@@ -22,29 +22,19 @@
     "utilization_change": 0.0,
     "borrow_rate_pct": 1.0,
     "borrow_rate_change": 0.0,
-    "days_to_cover": 2.0,
-    "days_to_cover_change": -0.35,
-    "stock_price": 138.74,
-    "stock_price_change": -1.13,
-    "stock_price_pct_change": -0.81,
-    "previous_close": 139.87
+    "days_to_cover": 1.96,
+    "days_to_cover_change": -0.03,
+    "stock_price": 132.01,
+    "stock_price_change": -6.73,
+    "stock_price_pct_change": -4.85,
+    "previous_close": 138.74
   },
   "status_summary": {
     "primary_status": "温和复苏盘整 (Moderate Rebound / Consolidation)",
     "squeeze_risk_level": "低风险 (Low Risk)",
-    "description": "已接入官方权威行情 API：2026年12月3日（周四） 纳斯达克盘中实时价为 $138.74（较前一交易日收盘 $139.87 变动 -0.81% / $-1.13，盘中已成交 68,495,000 股）。未平仓做空 137,068,748 股，当前回补天数（DTC）为 2.0 天，Short Interest 占流通盘 3.2%。"
+    "description": "已接入官方权威行情 API：2026年12月4日（周五） 纳斯达克盘中实时价为 $132.01（较前一交易日收盘 $138.74 变动 -4.85% / $-6.73，盘中已成交 70,019,296 股）。未平仓做空 137,068,748 股，当前回补天数（DTC）为 1.96 天，Short Interest 占流通盘 3.2%。"
   },
   "historical_data": [
-    {
-      "date": "2026-11-25",
-      "short_interest": 3.2,
-      "utilization": 65.0,
-      "borrow_rate": 1.0,
-      "days_to_cover": 0.92,
-      "price": 127.44,
-      "volume": 148279900,
-      "shares_short": 137068748
-    },
     {
       "date": "2026-11-27",
       "short_interest": 3.2,
@@ -90,9 +80,19 @@
       "short_interest": 3.2,
       "utilization": 65.0,
       "borrow_rate": 1.0,
-      "days_to_cover": 2.0,
+      "days_to_cover": 1.99,
       "price": 138.74,
-      "volume": 68495000,
+      "volume": 68760800,
+      "shares_short": 137068748
+    },
+    {
+      "date": "2026-12-04",
+      "short_interest": 3.2,
+      "utilization": 65.0,
+      "borrow_rate": 1.0,
+      "days_to_cover": 1.96,
+      "price": 132.01,
+      "volume": 70019296,
       "shares_short": 137068748
     }
   ]
