@@ -1,17 +1,17 @@
 {
-  "data_source": "Yahoo Finance / NASDAQ Official Market Feed (2026-12-16 正式收盘价: $147.21)",
+  "data_source": "Yahoo Finance / NASDAQ Live Feed (2026-12-17 盘中实时价: $150.32)",
   "computation_method": "API Ingestion + Quantitative Formula (DTC = Shares Short / Volume, SI = Shares Short / Float)",
-  "cache_version": "v_yf_2026-12-16_1797479797",
-  "last_updated": "2026-12-17 03:56:37",
-  "benchmark_date": "2026-12-16",
-  "benchmark_date_display": "2026年12月16日（周三）",
-  "is_live_tick": false,
-  "previous_close": 149.25,
+  "cache_version": "v_yf_2026-12-17_1797531035",
+  "last_updated": "2026-12-17 18:10:35",
+  "benchmark_date": "2026-12-17",
+  "benchmark_date_display": "2026年12月17日（周四）",
+  "is_live_tick": true,
+  "previous_close": 147.21,
   "ticker": "SPCX",
   "company_name": "Space Exploration Technologies Corp.",
   "raw_market_stats": {
-    "latest_close_price": 147.21,
-    "latest_daily_volume": 117650700,
+    "latest_close_price": 150.32,
+    "latest_daily_volume": 62740405,
     "estimated_shares_short": 157505217,
     "estimated_free_float": 4673515644
   },
@@ -22,29 +22,19 @@
     "utilization_change": 0.0,
     "borrow_rate_pct": 1.0,
     "borrow_rate_change": 0.0,
-    "days_to_cover": 1.34,
-    "days_to_cover_change": -0.15,
-    "stock_price": 147.21,
-    "stock_price_change": -2.04,
-    "stock_price_pct_change": -1.37,
-    "previous_close": 149.25
+    "days_to_cover": 2.51,
+    "days_to_cover_change": 1.17,
+    "stock_price": 150.32,
+    "stock_price_change": 3.11,
+    "stock_price_pct_change": 2.11,
+    "previous_close": 147.21
   },
   "status_summary": {
-    "primary_status": "温和复苏盘整 (Moderate Rebound / Consolidation)",
-    "squeeze_risk_level": "低风险 (Low Risk)",
-    "description": "已接入官方权威行情 API：2026年12月16日（周三） 纳斯达克正式收盘价为 $147.21（较前一交易日收盘 $149.25 变动 -1.37% / $-2.04，盘中已成交 117,650,700 股）。未平仓做空 157,505,217 股，当前回补天数（DTC）为 1.34 天，Short Interest 占流通盘 3.4%。"
+    "primary_status": "缩量盘整蓄势 (Low-Volume Consolidation)",
+    "squeeze_risk_level": "极低风险 / 逼空结束 (Extremely Low Risk)",
+    "description": "已接入官方权威行情 API：2026年12月17日（周四） 纳斯达克盘中实时价为 $150.32（较前一交易日收盘 $147.21 变动 +2.11% / +$3.11，盘中已成交 62,740,405 股）。未平仓做空 157,505,217 股，当前回补天数（DTC）为 2.51 天，Short Interest 占流通盘 3.4%。"
   },
   "historical_data": [
-    {
-      "date": "2026-12-09",
-      "short_interest": 3.4,
-      "utilization": 65.0,
-      "borrow_rate": 1.0,
-      "days_to_cover": 1.32,
-      "price": 137.98,
-      "volume": 119543400,
-      "shares_short": 157505217
-    },
     {
       "date": "2026-12-10",
       "short_interest": 3.4,
@@ -93,6 +83,16 @@
       "days_to_cover": 1.34,
       "price": 147.21,
       "volume": 117650700,
+      "shares_short": 157505217
+    },
+    {
+      "date": "2026-12-17",
+      "short_interest": 3.4,
+      "utilization": 65.0,
+      "borrow_rate": 1.0,
+      "days_to_cover": 2.51,
+      "price": 150.32,
+      "volume": 62740405,
       "shares_short": 157505217
     }
   ]
