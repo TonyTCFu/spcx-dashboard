@@ -1,17 +1,17 @@
 {
-  "data_source": "Yahoo Finance / NASDAQ Live Feed (2026-12-18 盘中实时价: $154.00)",
+  "data_source": "Yahoo Finance / NASDAQ Official Market Feed (2026-12-18 正式收盘价: $154.00)",
   "computation_method": "API Ingestion + Quantitative Formula (DTC = Shares Short / Volume, SI = Shares Short / Float)",
-  "cache_version": "v_yf_2026-12-18_1797641930",
-  "last_updated": "2026-12-19 00:58:50",
+  "cache_version": "v_yf_2026-12-18_1797649791",
+  "last_updated": "2026-12-19 03:09:51",
   "benchmark_date": "2026-12-18",
   "benchmark_date_display": "2026年12月18日（周五）",
-  "is_live_tick": true,
+  "is_live_tick": false,
   "previous_close": 152.41,
   "ticker": "SPCX",
   "company_name": "Space Exploration Technologies Corp.",
   "raw_market_stats": {
     "latest_close_price": 154.0,
-    "latest_daily_volume": 383203092,
+    "latest_daily_volume": 383562500,
     "estimated_shares_short": 157505217,
     "estimated_free_float": 4673515644
   },
@@ -32,7 +32,7 @@
   "status_summary": {
     "primary_status": "温和复苏盘整 (Moderate Rebound / Consolidation)",
     "squeeze_risk_level": "低风险 (Low Risk)",
-    "description": "已接入官方权威行情 API：2026年12月18日（周五） 纳斯达克盘中实时价为 $154.00（较前一交易日收盘 $152.41 变动 +1.04% / +$1.59，盘中已成交 383,203,092 股）。未平仓做空 157,505,217 股，当前回补天数（DTC）为 0.41 天，Short Interest 占流通盘 3.4%。"
+    "description": "已接入官方权威行情 API：2026年12月18日（周五） 纳斯达克正式收盘价为 $154.00（较前一交易日收盘 $152.41 变动 +1.04% / +$1.59，盘中已成交 383,562,500 股）。未平仓做空 157,505,217 股，当前回补天数（DTC）为 0.41 天，Short Interest 占流通盘 3.4%。"
   },
   "historical_data": [
     {
@@ -92,7 +92,7 @@
       "borrow_rate": 1.0,
       "days_to_cover": 0.41,
       "price": 154.0,
-      "volume": 383203092,
+      "volume": 383562500,
       "shares_short": 157505217
     }
   ]
