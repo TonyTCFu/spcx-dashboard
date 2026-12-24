@@ -1,8 +1,8 @@
 {
   "data_source": "Yahoo Finance / NASDAQ Live Feed (2026-12-24 盘中实时价: $155.15)",
   "computation_method": "API Ingestion + Quantitative Formula (DTC = Shares Short / Volume, SI = Shares Short / Float)",
-  "cache_version": "v_yf_2026-12-24_1798140046",
-  "last_updated": "2026-12-24 19:20:46",
+  "cache_version": "v_yf_2026-12-24_1798155556",
+  "last_updated": "2026-12-24 23:39:16",
   "benchmark_date": "2026-12-24",
   "benchmark_date_display": "2026年12月24日（周四）",
   "is_live_tick": true,
@@ -11,7 +11,7 @@
   "company_name": "Space Exploration Technologies Corp.",
   "raw_market_stats": {
     "latest_close_price": 155.15,
-    "latest_daily_volume": 44070872,
+    "latest_daily_volume": 44347471,
     "estimated_shares_short": 157505217,
     "estimated_free_float": 4683429820
   },
@@ -22,8 +22,8 @@
     "utilization_change": 0.0,
     "borrow_rate_pct": 1.0,
     "borrow_rate_change": 0.0,
-    "days_to_cover": 3.57,
-    "days_to_cover_change": 2.17,
+    "days_to_cover": 3.55,
+    "days_to_cover_change": 2.15,
     "stock_price": 155.15,
     "stock_price_change": 0.24,
     "stock_price_pct_change": 0.15,
@@ -32,7 +32,7 @@
   "status_summary": {
     "primary_status": "缩量盘整蓄势 (Low-Volume Consolidation)",
     "squeeze_risk_level": "极低风险 / 逼空结束 (Extremely Low Risk)",
-    "description": "已接入官方权威行情 API：2026年12月24日（周四） 纳斯达克盘中实时价为 $155.15（较前一交易日收盘 $154.91 变动 +0.15% / +$0.24，盘中已成交 44,070,872 股）。未平仓做空 157,505,217 股，当前回补天数（DTC）为 3.57 天，Short Interest 占流通盘 3.4%。"
+    "description": "已接入官方权威行情 API：2026年12月24日（周四） 纳斯达克盘中实时价为 $155.15（较前一交易日收盘 $154.91 变动 +0.15% / +$0.24，盘中已成交 44,347,471 股）。未平仓做空 157,505,217 股，当前回补天数（DTC）为 3.55 天，Short Interest 占流通盘 3.4%。"
   },
   "historical_data": [
     {
@@ -82,7 +82,7 @@
       "borrow_rate": 1.0,
       "days_to_cover": 1.4,
       "price": 154.91,
-      "volume": 112392400,
+      "volume": 112813100,
       "shares_short": 157505217
     },
     {
@@ -90,9 +90,9 @@
       "short_interest": 3.4,
       "utilization": 65.0,
       "borrow_rate": 1.0,
-      "days_to_cover": 3.57,
+      "days_to_cover": 3.55,
       "price": 155.15,
-      "volume": 44070872,
+      "volume": 44347471,
       "shares_short": 157505217
     }
   ]
